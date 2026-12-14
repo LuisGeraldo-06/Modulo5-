@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi panel de tareas</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+        <h1>Mi panel de actividades</h1>
+
+<!-- 
+    <form id="form-tarea" novalidate></form>
+
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <h1>Mi panel de tareas</h1>
+            <p>Organiza tus actividades y controla tus pendientes.</p>
+        </header>
+
+
+        <!-- FORMULARIO -->
+<!-- 
+        <section class="panel-formulario">
+
+            <h2>Crear nueva tarea</h2>
+
+            <form id="form-tarea">
+
+                <div class="campo">
+                    <label for="titulo">Título de la tarea</label>
+
+                    <input
+                        type="text"
+                        id="titulo"
+                        placeholder="Ej. Estudiar JavaScript"
+                        minlength="3"
+                        maxlength="80"
+                        required
+                    >
+                </div>
+
+
+                <div class="campo">
+                    <label for="prioridad">Prioridad</label>
+
+                    <select id="prioridad">
+
+                        <option value="baja">Baja</option>
+
+                        <option value="media" selected>Media</option>
+
+                        <option value="alta">Alta</option>
+
+                    </select>
+                </div>
+
+
+                <button type="submit" class="btn-crear">
+                    + Crear tarea
+                </button>
+
+            </form>
+
+            <p id="aviso"></p>
+
+        </section> -->
+
+
+        <!-- LISTA DE TAREAS -->
+
+        <!-- <section class="panel-lista">
+
+            <h2>Mis tareas</h2>
+
+            <ul id="lista-tareas">
+
+                <li>No hay tareas. Crea la primera.</li>
+
+            </ul>
+
+        </section>
+
+    </main> -->
+
+
+    <form id="form-tarea" novalidate>
+
+    <div class="campo">
+        <label for="titulo">Título de la tarea</label>
+        <input type="text" id="titulo" maxlength="80">
+    </div>
+
+    <div class="campo">
+        <label for="prioridad">Prioridad</label>
+
+        <select id="prioridad">
+            <option value="baja">Baja</option>
+            <option value="media" selected>Media</option>
+            <option value="alta">Alta</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn-crear">
+        Crear tarea
+    </button>
+
+</form>
+
+<p id="aviso"></p>
+
+<section class="panel-lista">
+    <h2>Mis tareas</h2>
+
+    <ul id="lista-tareas"></ul>
+</section>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
